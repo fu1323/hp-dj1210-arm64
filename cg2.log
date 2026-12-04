@@ -1,0 +1,31 @@
+DEBUG: cgpdftoraster version:2024.0 isURF=NO
+CoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+DEBUG: cgpdftoraster: "/Users/fuchunming/.gemini/antigravity/scratch/hp-dj1210-arm64/test.pdf" has 1 pages.
+DEBUG: cgpdftoraster: opened PPD file "/Users/fuchunming/.gemini/antigravity/scratch/hp-dj1210-arm64/build/ppd/hp-deskjet_1200_series.ppd"...
+DEBUG: cgpdftoraster: PreferredRotation = 90
+DEBUG: cupsPageSize=[595.44 841.68], cupsImagingBBox=[8.4 8.4 587.04 833.28]
+DEBUG: cgpdftoraster: width=595.44, length=841.68, top=8.40002, bottom=8.4, left=8.4, right=8.40002
+DEBUG: cupsWidth=4822, cupsHeight=6874
+DEBUG: cgpdftoraster: languageLevel = 3, mediaBox.size.width = 595.44, mediaBox.size.height = 841.68
+DEBUG: cgpdftoraster: colorspace = 1, bitsPerColor = 8
+DEBUG: cgpdftoraster: skipBytesPerRow = 8
+DEBUG: cgpdftoraster: band width = 4822, bytesPerRow = 19296, band height = 6874, height = 6874
+DEBUG: cgpdftoraster: context width = 4822, height = 6874, bitsPerComponent = 8, bitsPerPixel = 32, bytesPerRow = 19296, bitmapInfo = 5, resolution = (600.000000, 600.000000)
+DEBUG: HWResolution = [ 600 600 ]
+DEBUG: ImagingBoundingBox = [ 8 8 587 833 ]
+DEBUG: Margins = [ 8 8 ]
+DEBUG: PageSize = [ 595 841 ]
+DEBUG: cupsWidth = 4822
+DEBUG: cupsHeight = 6874
+DEBUG: cupsBitsPerColor = 8
+DEBUG: cupsBitsPerPixel = 24
+DEBUG: cupsBytesPerLine = 14466
+DEBUG: band = {0, 0; 595.44, 824.88}
+DEBUG: Erasing band to white...
+DEBUG: EraseContext [0 0 4822 13748]
+DEBUG: displayList=0x0
+DEBUG: drawSheet(c=0x772b0b3180, document=0x100d25f20, pageNum=1, mediaBox=[0 0 595.44 841.68], band=[0 0 595.44 824.88], nup=0x0, pageMap=0x0, fitToPage=0, preTransformP=0x0, rotation=0)
+DEBUG: Drawing unscaled page.
+DEBUG: docMediaBox=[0 0 595 842]
+DEBUG: scaled rect=[0 0 595 842]
+DEBUG: cgpdftoraster: bytes written for side 1 = 99439284, err = 0

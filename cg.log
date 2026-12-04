@@ -1,0 +1,29 @@
+DEBUG: cgpdftoraster version:2024.0 isURF=NO
+CoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+DEBUG: cgpdftoraster: "/Users/fuchunming/.gemini/antigravity/scratch/hp-dj1210-arm64/test.pdf" has 1 pages.
+DEBUG: cgpdftoraster: NOT using a PPD file!
+DEBUG: cupsPageSize=[612 792], cupsImagingBBox=[0 0 612 792]
+DEBUG: cgpdftoraster: width=612, length=792, top=0, bottom=0, left=0, right=0
+DEBUG: cupsWidth=850, cupsHeight=1100
+DEBUG: cgpdftoraster: languageLevel = -1, mediaBox.size.width = 612, mediaBox.size.height = 792
+DEBUG: cgpdftoraster: colorspace = 3, bitsPerColor = 1
+DEBUG: cgpdftoraster: band width = 850, bytesPerRow = 850, band height = 1100, height = 1100
+DEBUG: cgpdftoraster: context width = 850, height = 1100, bitsPerComponent = 8, bitsPerPixel = 8, bytesPerRow = 850, bitmapInfo = 0, resolution = (100.000000, 100.000000)
+DEBUG: HWResolution = [ 100 100 ]
+DEBUG: ImagingBoundingBox = [ 0 0 612 792 ]
+DEBUG: Margins = [ 0 0 ]
+DEBUG: PageSize = [ 612 792 ]
+DEBUG: cupsWidth = 850
+DEBUG: cupsHeight = 1100
+DEBUG: cupsBitsPerColor = 1
+DEBUG: cupsBitsPerPixel = 1
+DEBUG: cupsBytesPerLine = 107
+DEBUG: band = {0, 0; 612, 792}
+DEBUG: Erasing band to white...
+DEBUG: EraseContext [0 0 850 2200]
+DEBUG: displayList=0x0
+DEBUG: drawSheet(c=0x75c1000a80, document=0x100869f20, pageNum=1, mediaBox=[0 0 612 792], band=[0 0 612 792], nup=0x0, pageMap=0x0, fitToPage=0, preTransformP=0x0, rotation=0)
+DEBUG: Drawing unscaled page.
+DEBUG: docMediaBox=[0 0 595 842]
+DEBUG: scaled rect=[0 0 595 842]
+DEBUG: cgpdftoraster: bytes written for side 1 = 117700, err = 0
