@@ -1,4 +1,5 @@
 # HP DeskJet 1200 / 1210 macOS ARM64 原生 CUPS 驱动
+[说明手册](/PORTING_GUIDE.md)
 
 针对 macOS 28 移除 Rosetta 2 后苹果 2015 款旧版惠普驱动（`Inkjet9.driver`，`x86_64` 架构）无法运行的问题，本项目基于惠普官方开源 **HPLIP 3.24.4 (`hpcups`)** 源码移植并编译了纯正的 **Apple Silicon (`arm64`) 原生 CUPS 光栅滤镜**与专用中文 PPD 驱动。
 
